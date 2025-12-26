@@ -1,0 +1,47 @@
+<DOCTYPE html>
+<html lang="pt-BR"
+<head>
+<meta charset="UTF-8>
+<title>Coração Roxo</title>
+<style>
+body{
+display: flex;
+justify-content:center;
+aling-items:center;
+background: #111;
+}
+
+heart {
+position:relative
+width:100px;
+height:90px;
+transform:rotate(-45deg)
+
+.heart::before,
+.heart::after{
+content:"";
+position:absolute;
+width:100px;
+height:90px;
+background:purple;
+boder-radius:50%;
+}
+.hear::before`{
+top:-50px
+left:0;
+}
+
+heart::after{
+left:50px;
+top:0;
+}
+
+heart{
+background:purple;
+}
+</style>
+</head>
+<body>
+<div class="heart"></div>
+</body>
+</html>
